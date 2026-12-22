@@ -1,0 +1,13 @@
+
+{
+  "addons": {
+    "marssad-attendance@marssad.local": {
+      "updates": [
+        {
+          "version": "0.2.4",
+          "update_link": "https://github.com/kahwajirawan501-tech/MARSSAD-Attendance-Releases/releases/download/v0.2.4/attendance-0.2.4.xpi"
+        }
+      ]
+    }
+  }
+}
